@@ -1,3 +1,4 @@
-*.html linguist-vendored=true
-*.css linguist-vendored=true
-*.js linguist-vendored=true
+**/*.html linguist-vendored=true linguist-generated=true
+**/*.css linguist-vendored=true linguist-generated=true
+**/*.js linguist-vendored=true linguist-generated=true
+*.py linguist-language=Python
