@@ -1,7 +1,7 @@
+
+
 from selenium.webdriver.common.by import By
-
 from Pages.base_page import BasePage
-
 
 class LoginPage(BasePage):
 
@@ -9,20 +9,11 @@ class LoginPage(BasePage):
 
     PASSWORD = (By.NAME, "password")
 
-    LOGIN_BUTTON = (
-        By.CSS_SELECTOR,
-        "input[value='Log In']"
-    )
+    LOGIN_BUTTON = (By.CSS_SELECTOR,"input[value='Log In']")
 
-    ERROR_MESSAGE = (
-        By.CSS_SELECTOR,
-        "#rightPanel .error"
-    )
+    ERROR_MESSAGE = (By.CSS_SELECTOR,"#rightPanel .error")
 
-    LOGOUT_LINK = (
-        By.LINK_TEXT,
-        "Log Out"
-    )
+    LOGOUT_LINK = (By.LINK_TEXT,"Log Out" )
 
     def open_application(self, url):
 
